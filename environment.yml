@@ -1,0 +1,12 @@
+# Linux or macOS. The Windows build of DOLFINx has no PETSc support.
+name: fenicsx
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - fenics-dolfinx=0.10.0
+  - mpich
+  - petsc=*=real*
+  - petsc4py
+  - scipy
+  - pytest

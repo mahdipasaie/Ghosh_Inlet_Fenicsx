@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this software and identify the release or commit used for your results."
+type: software
+title: "Ghosh_Inlet_Fenicsx: Phase-field solidification with melt flow in FEniCSx"
+authors:
+  - family-names: Pashaei
+    given-names: Mahdi
+    website: "https://github.com/mahdipasaie"
+repository-code: "https://github.com/mahdipasaie/Ghosh_Inlet_Fenicsx"
+license: MIT
+version: "0.1.0"
+date-released: 2027-01-01
+keywords:
+  - solidification
+  - phase-field modeling
+  - melt flow
+  - FEniCSx

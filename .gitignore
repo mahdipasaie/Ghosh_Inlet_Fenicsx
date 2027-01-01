@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+results/
+.env
+.env.*
+.DS_Store
+*.npz
+*.log
+*.pem
+*.key
+*.vtu
+*.pvtu
+*.pvd
